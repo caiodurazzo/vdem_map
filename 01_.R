@@ -220,8 +220,8 @@ mapa
 ggsave(
   filename = "mapa_democracia_vdem_2025.png",
   plot = mapa,
-  width = 16,
-  height = 8,
-  dpi = 800,
+  width = 12,
+  height = 7,
+  dpi = 300,
   bg = "white"
 )
